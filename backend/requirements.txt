@@ -94,7 +94,7 @@ julius==0.2.7
 kiwisolver==1.4.5
 langchain==0.3.4
 langchain-community==0.3.3
-langchain-core==0.3.12
+langchain-core==1.2.22
 langchain-groq==0.2.0
 langchain-openai==0.2.3
 langchain-pinecone==0.2.0
@@ -189,7 +189,7 @@ rapidfuzz==3.9.7
 redis==5.0.8
 referencing==0.35.1
 regex==2024.7.24
-requests==2.32.3
+requests==2.33.0
 requests-toolbelt==1.0.0
 rich==13.7.1
 rpds-py==0.20.0
